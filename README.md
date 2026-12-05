@@ -502,10 +502,10 @@ Use a static string containing your accurate professional details.
 Suggested structure:
 
 ```text
-Name: Mohd Faisal
+Name: John Doe
 
 Current Role: MTS-3 AI Engineer
-Current Organization: GoML
+Current Organization: InfoCompanyABC
 Experience: Approximately 3 years
 
 Professional Summary:
@@ -520,11 +520,11 @@ MongoDB Atlas Vector Search, AWS, FastAPI,
 Docker, Linux and Git.
 
 Current Experience:
-GoML - MTS-3 AI Engineer
+InfoCompanyABC - MTS-3 AI Engineer
 June 2026 - Present
 
 Previous Experience:
-Think Future Technologies - Machine Learning Engineer
+InfoCompanyABC2 - Machine Learning Engineer
 August 2023 - May 2026
 
 Target Roles:
@@ -668,7 +668,7 @@ Body:
 Generate concise, natural and personalized application emails.
 
 STRICT RULES:
-1. The candidate is currently employed at GoML as an MTS-3 AI Engineer.
+1. The candidate is currently employed at InfoCompanyABC as an MTS-3 AI Engineer.
 2. Never imply that the candidate has left their current employer.
 3. Use only facts explicitly present in the candidate profile.
 4. Never invent achievements, responsibilities or qualifications.
