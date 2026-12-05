@@ -4,6 +4,11 @@ An AI-assisted job application outreach workflow built with **n8n, Ollama, Pytho
 
 The system reads job descriptions, extracts structured information using a locally hosted LLM, matches opportunities against a candidate profile, generates personalized application emails, validates recipients, and prepares emails with a PDF resume attachment.
 
+## Workflow Demo
+
+![Recruiter Outreach Automation Workflow](assets/workflow-demo.gif)
+
+
 The workflow is designed to prioritize privacy, accuracy, human approval and duplicate prevention.
 
 > **Important:** This project is intended for relevant, individualized job applications—not unsolicited mass mailing. Review and approve every application before sending.
